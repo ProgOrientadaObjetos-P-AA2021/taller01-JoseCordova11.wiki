@@ -7,6 +7,6 @@ Notas -> Una nota sirve para añadir cualquier tipo de comentario a un diagrama 
 Dependencias -> La relación de dependencia entre dos elementos de un diagrama significa que un cambio en el elemento destino puede implicar un cambio en el elemento origen, esta dependencia se representa por medio de una línea de trazo discontinuo entre los dos elementos con una flecha en su extremo
 el elemento dependiente es el origen de la flecha y el elemento del que depende es el destino.
 
-Referencias Bibliográficas:
+Referencias Bibliográficas: 
 https://www.teatroabadia.com/es/uploads/documentos/iagramas_del_uml.pdf
 https://www.lucidchart.com/pages/es/que-es-el-lenguaje-unificado-de-modelado-uml
