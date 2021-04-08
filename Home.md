@@ -11,4 +11,10 @@ el elemento dependiente es el origen de la flecha y el elemento del que depende 
 Referencias Bibliográficas: 
 
 https://www.teatroabadia.com/es/uploads/documentos/iagramas_del_uml.pdf
+
 https://www.lucidchart.com/pages/es/que-es-el-lenguaje-unificado-de-modelado-uml
+
+--------------------------------------------------------------------------------------------------------------------------------------
+2.Organizador grafico
+
+![Organizador grafico](https://raw.githubusercontent.com/ProgOrientadaObjetos-P-AA2021/taller01-JoseCordova11/main/Tipos%20de%20diagrama%20UML.png)
